@@ -1,0 +1,14 @@
+{
+  "name": "chainlink-proof-of-reserve-example",
+  "version": "1.0.0",
+  "description": "Example of Chainlink Proof of Reserve integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^0.8.0",
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "hardhat": "^2.12.0"
+  }
+} 
